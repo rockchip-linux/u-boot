@@ -1453,6 +1453,10 @@ static const struct drm_display_mode resolution_white[] = {
 	{ DRM_MODE(DRM_MODE_TYPE_DRIVER, 65000, 1024, 1048,
 		   1184, 1344, 768, 771, 777, 806, 0,
 		   DRM_MODE_FLAG_NHSYNC | DRM_MODE_FLAG_NVSYNC) },
+	/* Some HDMI sinks advertise this timing with positive sync. */
+	{ DRM_MODE(DRM_MODE_TYPE_DRIVER, 65000, 1024, 1048,
+		   1184, 1344, 768, 771, 777, 806, 0,
+		   DRM_MODE_FLAG_PHSYNC | DRM_MODE_FLAG_PVSYNC) },
 	/* 2. vic:4 - 1280x720@60Hz */
 	{ DRM_MODE(DRM_MODE_TYPE_DRIVER, 74250, 1280, 1390,
 		   1430, 1650, 720, 725, 730, 750, 0,
